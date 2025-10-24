@@ -6,7 +6,7 @@
 - 所有测试开发环境均在Debian12/13-Ubuntu24/25下LXD5.21/6.5下通过测试
 - 本程序基于Ubuntu/Debian最新系统开发，部署请优先使用最新的纯净镜像
 
-[一、安装LXD](https://github.com/HRET-Dev/zjmf-lxd-server/HRET-Dev/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
+[一、安装LXD](https://github.com/HRET-Dev/zjmf-lxd-server/HRET-Dev/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
 
 安装脚本
 ~~~

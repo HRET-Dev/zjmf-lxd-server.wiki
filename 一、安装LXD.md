@@ -1,6 +1,6 @@
 ### 1.一键命令
 ~~~
-bash <(curl -sSL https://github.com/HRET-Dev/zjmf-lxd-server/raw/refs/heads/main/install/lxd.sh)
+bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxd.sh)
 ~~~
 ### 2.参考日志
 ~~~

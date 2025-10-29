@@ -23,7 +23,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs
 
 安装脚本
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.2
+bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.3
 ~~~
 
 [四、配置魔方插件](https://github.com/HRET-Dev/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
@@ -32,7 +32,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs
 
 安装脚本
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdweb.sh) -v v1.0.2
+bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdweb.sh) -v v1.0.3
 ~~~
 
 [六、常见问题](https://github.com/HRET-Dev/zjmf-lxd-server/wiki/%E5%85%AD%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)

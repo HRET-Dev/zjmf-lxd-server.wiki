@@ -1,11 +1,11 @@
 ### 1.一键命令
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.2
+bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.3
 ~~~
 
 ### 2.参考日志
 ~~~
-root@runnervmrcw8b:~# bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.2
+root@runnervmrcw8b:~# bash <(curl -sSL https://raw.githubusercontent.com/HRET-Dev/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.3
 ========================================
       步骤 1/8: 检测系统环境
 ========================================
